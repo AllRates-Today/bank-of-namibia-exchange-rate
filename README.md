@@ -32,14 +32,14 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-23 by Bank of Namibia — 4 rates. Updated 2026-12-23.</summary>
+<summary>Table as text: published 2026-12-24 by Bank of Namibia — 4 rates. Updated 2026-12-24.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AOA | NAD | reference | 0.019 |
-| EUR | NAD | reference | 19.0812 |
-| GBP | NAD | reference | 22.8005 |
-| USD | NAD | reference | 17.8607 |
+| AOA | NAD | reference | 0.0191 |
+| EUR | NAD | reference | 18.9636 |
+| GBP | NAD | reference | 22.6664 |
+| USD | NAD | reference | 17.746 |
 
 </details>
 
